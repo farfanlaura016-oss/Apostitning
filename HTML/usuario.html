@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetSport - Notificaciones</title>
+    <link rel="stylesheet" href="/HTML/usuario.html">
+</head>
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            BetSport<span></span>
+        </div>
+
+        <div class="sports-title">
+            <h3>Deportes</h3>
+            <p>Explorar mercados</p>
+        </div>
+
+        <nav class="sports-menu">
+            <a href="#">
+                <span class="sport-icon">⚽</span>
+                <span>Fútbol</span>
+            </a>
+
+            <a href="#">
+                <span class="sport-icon">🏀</span>
+                <span>Baloncesto</span>
+            </a>
+
+            <a href="#">
+                <span class="sport-icon">🎾</span>
+                <span>Tenis</span>
+            </a>
+
+            <a href="#">
+                <span class="sport-icon">⚾</span>
+                <span>Béisbol</span>
+            </a>
+        </nav>
+
+        <button class="all-sports">
+            Ver todos los deportes
+        </button>
+
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <nav class="top-menu">
+                <a href="#">Inicio</a>
+                <a href="#">Deportes</a>
+                <a href="#">Historial</a>
+                <a href="#" class="active">Notificaciones</a>
+            </nav>
+
+            <div class="top-actions">
+                <span class="demo-text">Panel deportivo</span>
+                <button class="demo-button">+ Acción</button>
+                <span class="top-icon">▣</span>
+                <span class="top-icon">◯</span>
+            </div>
+
+        </header>
+
+        <section class="content">
+
+            <div class="title-row">
+
+                <div>
+                    <h1>Notificaciones</h1>
+                    <p>Tienes <strong id="unreadCount">2</strong> alertas sin leer.</p>
+                </div>
+
+                <button id="markRead" class="read-button">
+                    ✓✓ &nbsp; Marcar todas como leídas
+                </button>
+
+            </div>
+
+            <div class="notifications">
+
+                <div class="notification unread success">
+
+                    <div class="notification-icon">
+                        ✓
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-header">
+                            <h2>¡Resultado disponible!</h2>
+                            <span>Hace 5 min</span>
+                        </div>
+
+                        <p>
+                            La información del partido seleccionado
+                            ya está disponible para consultar.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="notification unread info">
+
+                    <div class="notification-icon">
+                        ◈
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-header">
+                            <h2>Nueva actualización disponible</h2>
+                            <span>Hace 2 horas</span>
+                        </div>
+
+                        <p>
+                            Hay nueva información deportiva disponible
+                            para consultar en el panel.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="notification">
+
+                    <div class="notification-icon">
+                        ▣
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-header">
+                            <h2>Actualización del sistema</h2>
+                            <span>Ayer</span>
+                        </div>
+
+                        <p>
+                            La actualización del sistema se procesó
+                            correctamente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="notification warning">
+
+                    <div class="notification-icon">
+                        !
+                    </div>
+
+                    <div class="notification-content">
+
+                        <div class="notification-header">
+                            <h2>Partido suspendido</h2>
+                            <span>23 May</span>
+                        </div>
+
+                        <p>
+                            El evento Real Madrid vs Valencia ha sido
+                            suspendido. Revisa nuevamente la información
+                            del encuentro.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/JS/usuario.js"></script>
+
+</body>
+</html>
