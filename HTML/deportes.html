@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetSport - Deportes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="logo" href="index.html">BetSport</a>
+
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="deportes.html" class="nav-link active">Deportes</a>
+            <a href="#historial" class="nav-link" id="historyLink">Historial</a>
+            <a href="#notificaciones" class="nav-link" id="notificationsLink">Notificaciones</a>
+        </nav>
+
+        <div class="top-actions">
+            <button class="deposit-btn" id="depositBtn">+ Depósito</button>
+            <button class="withdraw-btn" id="withdrawBtn">Retirar</button>
+            <button class="icon-btn" title="Billetera">▰</button>
+            <button class="icon-btn" title="Perfil">◯</button>
+        </div>
+    </header>
+
+    <main class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <div class="flag-icon">⚑</div>
+                <div>
+                    <strong>Deportes</strong>
+                    <span>Explorar mercados</span>
+                </div>
+            </div>
+
+            <div class="sports-menu">
+                <button class="sport-item selected" data-sport="futbol">⚽ <span>Fútbol</span></button>
+                <button class="sport-item" data-sport="baloncesto">◉ <span>Baloncesto</span></button>
+                <button class="sport-item" data-sport="tenis">⌁ <span>Tenis</span></button>
+                <button class="sport-item" data-sport="beisbol">⚾ <span>Béisbol</span></button>
+            </div>
+
+            <a href="deportes.html" class="all-sports">Ver todos los deportes</a>
+        </aside>
+
+        <section class="content">
+            <div class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="live-badge">◉ En Vivo</span>
+                    <h1>Champions League: Final</h1>
+                    <p>Real Madrid vs M. City <b>•</b> Minuto 75'</p>
+                </div>
+            </div>
+
+            <div class="league-tabs">
+                <button class="league-tab active">Todas las ligas</button>
+                <button class="league-tab">La Liga</button>
+                <button class="league-tab">Premier League</button>
+                <button class="league-tab">Serie A</button>
+            </div>
+
+            <div class="section-title">Destacados - Fútbol</div>
+
+            <div class="matches">
+                <article class="match-card">
+                    <div class="match-info">
+                        <div class="match-meta live">◉ 45' <span>La Liga</span></div>
+                        <div class="teams">
+                            <span>Barcelona</span><strong>2</strong>
+                            <span>Atlético Madrid</span><strong>1</strong>
+                        </div>
+                    </div>
+                    <div class="odds">
+                        <button class="odd" data-team="Barcelona" data-odd="2.10"><span>1</span><b>2.10</b></button>
+                        <button class="odd" data-team="Empate" data-odd="3.50"><span>X</span><b>3.50</b></button>
+                        <button class="odd" data-team="Atlético Madrid" data-odd="4.20"><span>2</span><b>4.20</b></button>
+                    </div>
+                </article>
+
+                <article class="match-card">
+                    <div class="match-info">
+                        <div class="match-meta">Hoy, 20:00 <span>Premier League</span></div>
+                        <div class="teams">
+                            <span>Arsenal</span><strong>-</strong>
+                            <span>Chelsea</span><strong>-</strong>
+                        </div>
+                    </div>
+                    <div class="odds">
+                        <button class="odd" data-team="Arsenal" data-odd="1.85"><span>1</span><b>1.85</b></button>
+                        <button class="odd" data-team="Empate" data-odd="3.20"><span>X</span><b>3.20</b></button>
+                        <button class="odd" data-team="Chelsea" data-odd="4.50"><span>2</span><b>4.50</b></button>
+                    </div>
+                </article>
+            </div>
+
+            <div class="status-message" id="statusMessage"></div>
+        </section>
+    </main>
+
+    <div class="modal" id="depositModal">
+        <div class="modal-box">
+            <button class="close-modal" data-close="depositModal">×</button>
+            <h2>Realizar depósito</h2>
+            <p>Ingresa el valor que deseas agregar a tu saldo virtual.</p>
+            <input id="depositAmount" type="number" min="1" placeholder="Ej. 50000">
+            <button class="modal-action" id="confirmDeposit">Agregar saldo</button>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #090f1d;
+    --sidebar: #171f2d;
+    --top: #242b3a;
+    --card: #151d2b;
+    --card-dark: #0c1422;
+    --text: #eef2f7;
+    --muted: #aab3c1;
+    --green: #31e6ae;
+    --blue: #0878ed;
+    --border: #263143;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+button, a {
+    font: inherit;
+}
+
+button {
+    border: 0;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.topbar {
+    height: 70px;
+    background: var(--top);
+    display: flex;
+    align-items: center;
+    padding: 0 52px;
+    gap: 45px;
+}
+
+.logo {
+    color: var(--green);
+    font-size: 27px;
+    font-weight: 800;
+    min-width: 115px;
+}
+
+.main-nav {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-link {
+    color: #d5dae1;
+    font-size: 17px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: .2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--green);
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 14px;
+    left: -12px;
+    right: -12px;
+    height: 2px;
+    background: var(--green);
+    border-radius: 10px;
+}
+
+.top-actions {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.deposit-btn {
+    background: #0cc58f;
+    color: #062c23;
+    padding: 10px 21px;
+    border-radius: 25px;
+    font-weight: 700;
+    letter-spacing: .2px;
+}
+
+.withdraw-btn {
+    color: #e2e6ec;
+    background: transparent;
+}
+
+.icon-btn {
+    background: transparent;
+    color: #d6dde7;
+    font-size: 24px;
+    width: 25px;
+}
+
+.app-layout {
+    min-height: calc(100vh - 70px);
+    display: flex;
+}
+
+.sidebar {
+    width: 276px;
+    min-width: 276px;
+    background: var(--sidebar);
+    border-right: 1px solid #202a3b;
+    padding: 17px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-title {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    padding: 0 0 25px;
+}
+
+.flag-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #293344;
+    display: grid;
+    place-items: center;
+    color: var(--green);
+    font-size: 22px;
+}
+
+.sidebar-title strong {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 2px;
+}
+
+.sidebar-title span {
+    display: block;
+    color: #c0c6d0;
+    font-size: 14px;
+}
+
+.sports-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sport-item {
+    height: 54px;
+    border-radius: 10px;
+    background: transparent;
+    color: #d4dae2;
+    text-align: left;
+    padding: 0 16px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    transition: .2s;
+}
+
+.sport-item:hover {
+    background: #202a3a;
+}
+
+.sport-item.selected {
+    background: #0878ed;
+    color: white;
+}
+
+.sport-item:first-letter {
+    font-size: 22px;
+}
+
+.all-sports {
+    margin-top: auto;
+    height: 45px;
+    border: 1px solid #327b79;
+    border-radius: 7px;
+    color: var(--green);
+    display: grid;
+    place-items: center;
+    font-weight: 600;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.all-sports:hover {
+    background: rgba(49, 230, 174, .08);
+}
+
+.content {
+    flex: 1;
+    max-width: 1100px;
+    padding: 50px;
+    margin: 0 auto;
+}
+
+.hero {
+    height: 340px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    background:
+        linear-gradient(90deg, rgba(6,13,26,.98) 0%, rgba(6,13,26,.82) 35%, rgba(6,13,26,.45) 75%, rgba(6,13,26,.70) 100%),
+        linear-gradient(180deg, rgba(5,12,24,.10), #0a1220 100%),
+        url("https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1400&q=80") center/cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #0a1220 0%, transparent 55%);
+}
+
+.hero-content {
+    position: absolute;
+    left: 27px;
+    bottom: 44px;
+}
+
+.live-badge {
+    display: inline-block;
+    color: var(--green);
+    background: rgba(16, 64, 60, .7);
+    border: 1px solid #167c6b;
+    border-radius: 5px;
+    padding: 6px 11px;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+    letter-spacing: -.7px;
+}
+
+.hero p {
+    color: #d6dce5;
+    font-size: 16px;
+}
+
+.hero p b {
+    margin: 0 11px;
+    color: #aeb7c4;
+}
+
+.league-tabs {
+    display: flex;
+    gap: 13px;
+    margin: 36px 0 38px;
+}
+
+.league-tab {
+    padding: 10px 19px;
+    border-radius: 24px;
+    border: 1px solid var(--border);
+    color: #d8dde5;
+    background: transparent;
+    transition: .2s;
+}
+
+.league-tab:hover {
+    border-color: #3b4a61;
+}
+
+.league-tab.active {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.matches {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.match-card {
+    min-height: 118px;
+    background: var(--card);
+    border: 1px solid #202a3a;
+    border-radius: 10px;
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.match-info {
+    min-width: 0;
+}
+
+.match-meta {
+    color: #d6dce5;
+    font-size: 13px;
+    margin-bottom: 11px;
+}
+
+.match-meta span {
+    margin-left: 10px;
+    color: #d2d8e1;
+}
+
+.match-meta.live {
+    color: var(--green);
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: 150px 35px;
+    row-gap: 10px;
+    color: #e7ebf1;
+    font-size: 17px;
+}
+
+.teams strong {
+    font-size: 20px;
+}
+
+.odds {
+    display: flex;
+    gap: 11px;
+}
+
+.odd {
+    width: 84px;
+    height: 58px;
+    background: var(--card-dark);
+    border-radius: 4px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    transition: .2s;
+}
+
+.odd span {
+    font-size: 13px;
+}
+
+.odd b {
+    color: var(--green);
+    font-size: 15px;
+}
+
+.odd:hover,
+.odd.selected {
+    outline: 1px solid var(--green);
+    background: #101d2d;
+    transform: translateY(-2px);
+}
+
+.status-message {
+    min-height: 25px;
+    color: var(--green);
+    margin-top: 17px;
+    font-size: 14px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.72);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-box {
+    width: min(420px, calc(100% - 30px));
+    background: #171f2d;
+    border: 1px solid #2b374a;
+    border-radius: 14px;
+    padding: 28px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,.45);
+}
+
+.modal-box h2 {
+    margin-bottom: 8px;
+}
+
+.modal-box p {
+    color: var(--muted);
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.modal-box input {
+    width: 100%;
+    padding: 13px;
+    background: #0d1523;
+    color: white;
+    border: 1px solid #2b374a;
+    border-radius: 7px;
+    outline: none;
+    margin-bottom: 14px;
+}
+
+.modal-action {
+    width: 100%;
+    padding: 13px;
+    border-radius: 7px;
+    background: var(--green);
+    color: #062c23;
+    font-weight: 700;
+}
+
+.close-modal {
+    position: absolute;
+    right: 14px;
+    top: 10px;
+    background: transparent;
+    color: #cdd4df;
+    font-size: 28px;
+}
+
+@media (max-width: 900px) {
+    .topbar {
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .content {
+        padding: 25px;
+    }
+
+    .match-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .odds {
+        width: 100%;
+    }
+
+    .odd {
+        flex: 1;
+    }
+}
+
+@media (max-width: 650px) {
+    .topbar {
+        height: auto;
+        min-height: 70px;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .logo {
+        min-width: auto;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        height: 42px;
+        justify-content: space-between;
+    }
+
+    .top-actions {
+        gap: 8px;
+    }
+
+    .withdraw-btn,
+    .icon-btn {
+        display: none;
+    }
+
+    .app-layout {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 12px 15px;
+    }
+
+    .sports-menu {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .sport-item {
+        justify-content: center;
+        padding: 0 5px;
+        gap: 5px;
+        font-size: 12px;
+    }
+
+    .all-sports {
+        margin-top: 12px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .hero {
+        height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .league-tabs {
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+
+    .league-tab {
+        white-space: nowrap;
+    }
+
+    .odds {
+        gap: 6px;
+    }
+
+    .odd {
+        height: 54px;
+    }
+
+    .teams {
+        grid-template-columns: 125px 30px;
+    }
+}
