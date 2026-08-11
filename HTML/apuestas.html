@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetSport - Historial</title>
+    <link rel="stylesheet" href="apuestas.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">BetSport</div>
+
+    <nav class="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Deportes</a>
+        <a href="#" class="activo">Historial</a>
+        <a href="#">Notificaciones</a>
+    </nav>
+
+    <div class="acciones">
+        <button class="deposito">+ Depósito</button>
+        <button class="retirar">Retirar</button>
+        <i class="fa-regular fa-credit-card"></i>
+        <i class="fa-regular fa-circle-user"></i>
+    </div>
+
+</header>
+
+<div class="contenedor">
+
+    <aside class="sidebar">
+
+        <div class="titulo-sidebar">
+            <h2>Deportes</h2>
+            <p>Explorar mercados</p>
+        </div>
+
+        <div class="deporte">
+            <i class="fa-regular fa-futbol"></i>
+            <span>Fútbol</span>
+        </div>
+
+        <div class="deporte">
+            <i class="fa-solid fa-basketball"></i>
+            <span>Baloncesto</span>
+        </div>
+
+        <div class="deporte">
+            <i class="fa-solid fa-table-tennis-paddle-ball"></i>
+            <span>Tenis</span>
+        </div>
+
+        <div class="deporte">
+            <i class="fa-solid fa-baseball"></i>
+            <span>Béisbol</span>
+        </div>
+
+        <button class="todos-deportes">
+            Ver todos los deportes
+        </button>
+
+    </aside>
+
+    <main class="contenido">
+
+        <div class="encabezado">
+
+            <div>
+                <h1>Historial de Apuestas</h1>
+                <p>Revisa tus apuestas recientes y su estado.</p>
+            </div>
+
+            <div class="filtros">
+                <input type="date" id="fecha">
+
+                <select id="estado">
+                    <option value="todos">Todos los estados</option>
+                    <option value="ganada">Ganada</option>
+                    <option value="perdida">Perdida</option>
+                    <option value="pendiente">Pendiente</option>
+                </select>
+            </div>
+
+        </div>
+
+        <section class="tabla-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Evento</th>
+                        <th>Cuota</th>
+                        <th>Importe</th>
+                        <th>Estado</th>
+                        <th>Ganancia</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaApuestas">
+
+                    <tr data-estado="ganada">
+                        <td>15 Oct 2023, 14:30</td>
+
+                        <td class="evento">
+                            <strong>Real Madrid vs FC Barcelona</strong>
+                            <small>Ganador del partido: Real Madrid</small>
+                        </td>
+
+                        <td class="cuota">2.10</td>
+                        <td>$50.00</td>
+
+                        <td>
+                            <span class="estado ganada">Ganada</span>
+                        </td>
+
+                        <td class="ganancia">+$105.00</td>
+                    </tr>
+
+                    <tr data-estado="perdida">
+                        <td>14 Oct 2023, 20:00</td>
+
+                        <td class="evento">
+                            <strong>Lakers vs Warriors</strong>
+                            <small>Total Puntos: Más de 220.5</small>
+                        </td>
+
+                        <td class="cuota">1.85</td>
+                        <td>$30.00</td>
+
+                        <td>
+                            <span class="estado perdida">Perdida</span>
+                        </td>
+
+                        <td>$0.00</td>
+                    </tr>
+
+                    <tr data-estado="pendiente">
+                        <td>16 Oct 2023, 18:45</td>
+
+                        <td class="evento">
+                            <strong>Nadal vs Djokovic</strong>
+                            <small>Ganador del partido: Nadal</small>
+                        </td>
+
+                        <td class="cuota">2.40</td>
+                        <td>$100.00</td>
+
+                        <td>
+                            <span class="estado pendiente">Pendiente</span>
+                        </td>
+
+                        <td>--</td>
+                    </tr>
+
+                    <tr data-estado="ganada">
+                        <td>12 Oct 2023, 16:00</td>
+
+                        <td class="evento">
+                            <strong>Yankees vs Red Sox</strong>
+                            <small>Handicap: Yankees -1.5</small>
+                        </td>
+
+                        <td class="cuota">1.95</td>
+                        <td>$25.00</td>
+
+                        <td>
+                            <span class="estado ganada">Ganada</span>
+                        </td>
+
+                        <td class="ganancia">+$48.75</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="pie-tabla">
+
+                <span>
+                    Mostrando <b id="contador">4</b> de 24 apuestas
+                </span>
+
+                <div>
+                    <button class="pagina" id="anterior">Anterior</button>
+                    <button class="pagina" id="siguiente">Siguiente</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="apuestas.js"></script>
+
+</body>
+</html>
