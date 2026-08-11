@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetSport</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/styles_index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg mi-navbar px-4">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-green fw-bold fs-3" href="#">BetSport</a>
+            
+            <div class="collapse navbar-collapse ms-4">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active-link" href="#" onclick="alert('Sección: Inicio')">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-secondary-custom" href="#" onclick="alert('Sección: Deportes')">Deportes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-secondary-custom" href="#" onclick="alert('Sección: Historial')">Historial</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-secondary-custom" href="#" onclick="alert('Sección: Notificaciones')">Notificaciones</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2">
+                    <button class="btn btn-deposito" onclick="alert('Abrir modal de Depósito')">+ Depósito</button>
+                    <button class="btn btn-retirar" onclick="alert('Abrir modal de Retiro')">Retirar</button>
+                    
+                    <button class="btn btn-icon ms-2" onclick="alert('Ver Saldo / Billetera')"><i class="fa-regular fa-credit-card"></i></button>
+                    <button class="btn btn-icon" onclick="alert('Ver Perfil de Usuario')"><i class="fa-regular fa-user"></i></button>
+                    <button class="btn btn-icon" onclick="alert('Ajustes de Configuración')"><i class="fa-solid fa-sliders"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid my-4 px-4">
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-4">
+                <div class="panel-card mb-3 p-2 d-flex align-items-center">
+                    <i class="fa-solid fa-magnifying-glass text-secondary ms-2 me-2"></i>
+                    <input type="text" class="form-control input-busqueda" placeholder="Buscar equipo, torneo...">
+                </div>
+
+                <div class="panel-card p-3">
+                    <h5 class="logo-green fw-bold fs-5 mb-0">Deportes</h5>
+                    <p class="text-secondary-custom small mb-3">Explorar mercados</p>
+
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-deporte active" onclick="alert('Categoría seleccionada: Fútbol')">
+                            <i class="fa-solid fa-futbol me-2"></i> Fútbol
+                        </button>
+                        <button class="btn btn-deporte" onclick="alert('Categoría seleccionada: Baloncesto')">
+                            <i class="fa-solid fa-basketball me-2"></i> Baloncesto
+                        </button>
+                        <button class="btn btn-deporte" onclick="alert('Categoría seleccionada: Tenis')">
+                            <i class="fa-solid fa-baseball-bat-ball me-2"></i> Tenis
+                        </button>
+                        <button class="btn btn-deporte" onclick="alert('Categoría seleccionada: Béisbol')">
+                            <i class="fa-solid fa-baseball me-2"></i> Béisbol
+                        </button>
+                    </div>
+
+                    <div class="text-center mt-3">
+                        <a href="#" class="logo-green small text-decoration-none" onclick="alert('Cargando todos los deportes...')">Ver todos los deportes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-8">
+                <div class="banner-destacado p-4 mb-4 d-flex justify-content-between align-items-end">
+                    <div>
+                        <span class="badge-destacado">PARTIDO DESTACADO</span>
+                        <h2 class="fw-extrabold text-white mt-2 mb-1">Real Madrid vs Barcelona</h2>
+                        <p class="text-secondary-custom mb-0">La Liga • Hoy, 21:00</p>
+                    </div>
+                    <button class="btn btn-apostar-ahora" onclick="alert('¡Apuesta rápida seleccionada para Real Madrid vs Barcelona!')">Apostar Ahora</button>
+                </div>
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="fa-regular fa-clock logo-green"></i>
+                    <h5 class="fw-bold text-white mb-0">Eventos Próximos</h5>
+                </div>
+
+                <div class="panel-card p-3 mb-3 d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="text-secondary-custom small mb-2">Premier League • Mañana, 16:00</p>
+                        <div class="fw-semibold text-white mb-1"><span class="badge-equipo me-2">ARS</span> Arsenal</div>
+                        <div class="fw-semibold text-white"><span class="badge-equipo me-2">CHE</span> Chelsea</div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: Arsenal (Gana 1) - Cuota 2.10')">
+                            <span class="small text-secondary-custom d-block">1</span>
+                            <span class="fw-bold logo-green">2.10</span>
+                        </button>
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: Empate (X) - Cuota 3.40')">
+                            <span class="small text-secondary-custom d-block">X</span>
+                            <span class="fw-bold logo-green">3.40</span>
+                        </button>
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: Chelsea (Gana 2) - Cuota 3.60')">
+                            <span class="small text-secondary-custom d-block">2</span>
+                            <span class="fw-bold logo-green">3.60</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="panel-card p-3 d-flex justify-content-between align-items-center">
+                    <div>
+                        <p class="text-secondary-custom small mb-2">Serie A • Mañana, 20:45</p>
+                        <div class="fw-semibold text-white mb-1"><span class="badge-equipo me-2">MIL</span> AC Milan</div>
+                        <div class="fw-semibold text-white"><span class="badge-equipo me-2">INT</span> Inter Milan</div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: AC Milan (Gana 1) - Cuota 2.80')">
+                            <span class="small text-secondary-custom d-block">1</span>
+                            <span class="fw-bold logo-green">2.80</span>
+                        </button>
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: Empate (X) - Cuota 3.10')">
+                            <span class="small text-secondary-custom d-block">X</span>
+                            <span class="fw-bold logo-green">3.10</span>
+                        </button>
+                        <button class="btn btn-cuota" onclick="alert('Añadido al cupón: Inter Milan (Gana 2) - Cuota 2.65')">
+                            <span class="small text-secondary-custom d-block">2</span>
+                            <span class="fw-bold logo-green">2.65</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-12 h-100">
+                <div class="panel-card p-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom border-dark-subtle">
+                        <div class="d-flex align-items-center gap-2 logo-green">
+                            <i class="fa-solid fa-receipt"></i>
+                            <h5 class="fw-bold text-white mb-0">Cupón de Apuestas</h5>
+                        </div>
+                        <span class="badge rounded-circle bg-secondary px-2 py-1">1</span>
+                    </div>
+
+                    <div class="bet-card-inner p-3 mb-4">
+                        <p class="text-secondary-custom small mb-1">Ganador del Partido (1X2)</p>
+                        <h6 class="fw-bold text-white mb-1">Real Madrid</h6>
+                        <p class="text-secondary-custom extra-small mb-2">Real Madrid vs Barcelona</p>
+                        <div class="text-end fw-bold logo-green fs-5">1.85</div>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label class="text-secondary-custom small mb-1">Valor a apostar</label>
+                        <div class="input-group input-cupon-group">
+                            <span class="input-group-text text-secondary bg-transparent border-0">€</span>
+                            <input type="number" id="valorApostar" class="form-control bg-transparent text-white border-0 fw-bold" value="50">
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <span class="text-secondary-custom small">Ganancia potencial</span>
+                        <span class="logo-green fw-bold fs-5">€ 92.50</span>
+                    </div>
+
+                    <button class="btn btn-confirmar-apuesta w-100" onclick="confirmarApuesta()">Confirmar Apuesta</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
